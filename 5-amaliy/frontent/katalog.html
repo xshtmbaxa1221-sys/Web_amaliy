@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog — Xiva sayohat</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="sarlavha"><a class="logo" href="index.html">Xiva sayohat</a><nav><a href="index.html">Bosh sahifa</a><a href="katalog.html">Katalog</a><a href="api-sahifa.html">Tashqi API</a><a href="aloqa.html">Aloqa</a></nav><div class="amallar"><a class="sevimli-havola" href="katalog.html">Sevimlilar: <span id="sevimli-soni">0</span></a><button type="button" id="tema-tugma">Tungi rejim</button></div></header>
+<main><h1>Xiva joylari katalogi</h1>
+<section class="statistika" id="statistika" aria-label="Statistika"></section>
+<details class="qosh"><summary>Yangi joy qo'shish</summary>
+<form id="qosh-forma" novalidate>
+<div class="boshqaruv">
+<label>Nomi<input name="nomi" type="text"></label>
+<label>Turkum<input name="kategoriya" type="text" placeholder="masalan: minora"></label>
+<label>Narx (so'm)<input name="narx" type="number" min="0"></label>
+<label>Rasm manzili (ixtiyoriy)<input name="rasm" type="text" placeholder="rasmlar/1.jpg"></label>
+<label>Teglar (vergul bilan)<input name="teglar" type="text"></label>
+<label>Tavsif<input name="tavsif" type="text"></label>
+</div>
+<label class="belgi"><input name="mavjud" type="checkbox" checked> Mavjud</label>
+<button class="tugma" type="submit" id="qosh-tugma">Qo'shish</button>
+<p class="xato" id="qosh-xabar" role="status"></p>
+</form></details>
+<section class="boshqaruv">
+<label>Qidiruv<input type="search" id="qidiruv" placeholder="Masalan: minora"></label>
+<label>Turkum<select id="kategoriya"><option value="hammasi">Hammasi</option></select></label>
+<label>Saralash<select id="saralash"><option value="asl">Odatiy tartib</option><option value="narx-osish">Narx: arzondan qimmatga</option><option value="narx-kamayish">Narx: qimmatdan arzonga</option><option value="nom">Nom: alifbo bo'yicha</option></select></label>
+</section>
+<p class="holat" id="holat" role="status"></p>
+<p class="holat">Ko'rsatilmoqda: <strong id="soni">0</strong> ta</p>
+<div class="setka" id="konteyner"></div>
+<p class="bosh" id="bosh-xabar" hidden>Hech narsa topilmadi. Qidiruv yoki filtrni o'zgartiring.</p></main>
+<footer class="past">Xiva sayohat · Urganch davlat universiteti, Web dasturlash 4-amaliy ish</footer>
+<script src="js/ui.js"></script><script src="js/katalog.js"></script></body></html>
