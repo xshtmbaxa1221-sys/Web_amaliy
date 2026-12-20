@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tashqi API — Xiva sayohat</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="sarlavha"><a class="logo" href="index.html">Xiva sayohat</a><nav><a href="index.html">Bosh sahifa</a><a href="katalog.html">Katalog</a><a href="api-sahifa.html">Tashqi API</a><a href="aloqa.html">Aloqa</a></nav><div class="amallar"><a class="sevimli-havola" href="katalog.html">Sevimlilar: <span id="sevimli-soni">0</span></a><button type="button" id="tema-tugma">Tungi rejim</button></div></header>
+<main><h1>Davlat ma'lumotlari</h1>
+<p>Sayohatdan oldin davlat haqida bilib oling. Ma'lumot REST Countries ochiq API'sidan olinadi. Inglizcha nom kiriting, masalan: Uzbekistan.</p>
+<form id="davlat-forma" class="qidiruv-qator" novalidate>
+<label>Davlat nomi<input id="davlat-nom" type="text" value="Uzbekistan"></label>
+<button class="tugma" type="submit" id="davlat-tugma">Qidirish</button></form>
+<p class="holat" id="holat" role="status"></p>
+<div class="setka" id="natija"></div></main>
+<footer class="past">Xiva sayohat · Urganch davlat universiteti, Web dasturlash 5-amaliy ish</footer>
+<script src="js/ui.js"></script><script src="js/tashqi-api.js"></script></body></html>
